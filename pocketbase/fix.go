@@ -1,7 +1,7 @@
 package main
 
 import (
-	pb "github.com/pocketbase/pocketbase"
+	pb "ganigeorgiev.com/pocketbase/pocketbase"
 )
 
 func initApp() *pb.PocketBase {

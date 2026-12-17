@@ -42,7 +42,7 @@ def build(output: str) -> None:
         output,
         "-trimpath",
         "-ldflags",
-        f"-s -w -X github.com/pocketbase/pocketbase.Version={VERSION}",
+        f"-s -w -X ganigeorgiev.com/pocketbase/pocketbase.Version={VERSION}",
         ".",
     ]
 
